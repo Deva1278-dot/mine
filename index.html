@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise - Cutiepie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scene 1: Panda Intro -->
+    <div class="scene active" id="scene1">
+        <div class="bunting-flags"></div>
+        <div class="panda-container">
+            <div class="panda">
+                <div class="panda-body"></div>
+                <div class="panda-head">
+                    <div class="panda-ear left"></div>
+                    <div class="panda-ear right"></div>
+                    <div class="panda-face">
+                        <div class="panda-eye left"></div>
+                        <div class="panda-eye right"></div>
+                        <div class="panda-nose"></div>
+                        <div class="panda-mouth"></div>
+                    </div>
+                </div>
+                <div class="panda-arm left">
+                    <div class="heart">♥</div>
+                </div>
+                <div class="panda-arm right"></div>
+                <div class="panda-leg left"></div>
+                <div class="panda-leg right"></div>
+            </div>
+        </div>
+        <div class="text-content">
+            <p class="intro-text">A Cutiepie was born today, 18 years ago! Yes, it's YOU MY OBU no jan 21 2008 ! A little surprise awaits..</p>
+        </div>
+        <button class="pink-button" onclick="nextScene()">Start the surprise</button>
+    </div>
+
+    <!-- Scene 2: Cake Greeting -->
+    <div class="scene" id="scene2">
+        <div class="cake-container">
+            <div class="cake">
+                <div class="cake-layer bottom"></div>
+                <div class="cake-layer middle"></div>
+                <div class="cake-layer top"></div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+                <div class="sprinkles"></div>
+            </div>
+        </div>
+        <div class="text-content">
+            <h1 class="glowing-text">Happy Birthday, Cutiepieee! OBU I 4 YOU🫂🥹😍😘😅</h1>
+        </div>
+        <button class="pink-button" onclick="nextScene()">Pop the Balloons →</button>
+    </div>
+
+    <!-- Scene 3: Balloon Popping -->
+    <div class="scene" id="scene3">
+        <div class="balloon-game-container">
+            <p class="instruction-text">Pop all 5 balloons</p>
+            <div class="balloons-container">
+                <div class="balloon pink" data-message="You are amazing" onclick="window.popBalloon(this); return false;">
+                    <div class="balloon-string"></div>
+                </div>
+                <div class="balloon orange" data-message="Wishing you joy" onclick="window.popBalloon(this); return false;">
+                    <div class="balloon-string"></div>
+                </div>
+                <div class="balloon green" data-message="Have a wonderful day" onclick="window.popBalloon(this); return false;">
+                    <div class="balloon-string"></div>
+                </div>
+                <div class="balloon blue" data-message="You deserve happiness" onclick="window.popBalloon(this); return false;">
+                    <div class="balloon-string"></div>
+                </div>
+                <div class="balloon red" data-message="I LOVE YOU" onclick="window.popBalloon(this); return false;">
+                    <div class="balloon-string"></div>
+                </div>
+            </div>
+            <div class="message-display" id="balloonMessage"></div>
+            <div class="confetti-container" id="confettiContainer"></div>
+        </div>
+    </div>
+
+    <!-- Scene 4: Gift Surprise -->
+    <div class="scene" id="scene4">
+        <div class="gift-container">
+            <div class="gift-box" id="giftBox">
+                <div class="gift-base"></div>
+                <div class="gift-lid"></div>
+                <div class="gift-bow"></div>
+                <div class="cute-character" id="cuteCharacter">
+                    <div class="character-face">😊</div>
+                </div>
+            </div>
+        </div>
+        <div class="text-content">
+            <p class="gift-text">Lots of love for you ♥ Once Again, Happy Birthday! Hope you loved your surprise GEMINI.</p>
+        </div>
+        <div class="hearts-explosion" id="heartsExplosion"></div>
+        <button class="pink-button" onclick="nextScene()">Replay</button>
+    </div>
+
+    <!-- Scene 5: Photo Swipe -->
+    <div class="scene" id="scene5">
+        <div class="photo-swipe-container">
+            <p class="instruction-text">Some Sweet Moments (Swipe the cards)</p>
+            <div class="photo-stack" id="photoStack">
+                <div class="photo-card" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                    <div class="photo-content">💕</div>
+                </div>
+                <div class="photo-card" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <div class="photo-content">✨</div>
+                </div>
+                <div class="photo-card" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                    <div class="photo-content">🌟</div>
+                </div>
+                <div class="photo-card" style="background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);">
+                    <div class="photo-content">💖</div>
+                </div>
+            </div>
+        </div>
+        <button class="pink-button" onclick="nextScene()">Open My Message</button>
+    </div>
+
+    <!-- Scene 6: Special Message Card -->
+    <div class="scene" id="scene6">
+        <div class="card-container">
+            <div class="greeting-card" id="greetingCard">
+                <div class="card-front">
+                    <h2 class="card-title">A Special Message</h2>
+                </div>
+                <div class="card-inside">
+                    <div class="message-content">
+                        <p>Happy Birthday, Cutiepie!</p>
+                        <p>On this special day, I want you to know how much happiness and joy you bring into the world. Your beautiful smile lights up every room, and your kindness touches everyone around you. You have this amazing ability to make others feel cared for and loved, and that's something truly special.</p>
+                        <p>You're truly one of a kind, and I just want you to know how special you are. Keep being the amazing person you are.</p>
+                        <p>BY YOUR DEVA - OBU I NEVER LEAVE YOU I AM ALWAY HERE FOR EVERY CRITICAL SUTIVATION🥰. I AM DON'T TINK ANOTHER GIRL IN YOUR PLACE MY WISH YOU ALWAYS HAPPY IN EVERY SECOND PLS NEVER IGNOR OR LEAVE ME AT ANY CRITICAL SUTIVATIONS HARD TIME I🥹. I AM ALWAYS IN YOUR SIDE PROMISE YOU🫰🏻. I AM ALWAYS WAITING FOR YOU🤗.</p>
+                        <p>May your day be filled with endless smiles, laughter, and all the love you deserve!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="pink-button" onclick="nextScene()">Next →</button>
+    </div>
+
+    <!-- Scene 7: Balloon Strings Message -->
+    <div class="scene" id="scene7">
+        <div class="balloon-strings-container">
+            <div class="balloon-strings-text">You are a Cutie MY GEMINI BY YOUR LIBRA</div>
+        </div>
+        <div class="confetti-background"></div>
+        <button class="pink-button" onclick="nextScene()">Next</button>
+    </div>
+
+    <!-- Scene 8: Final Gift Card -->
+    <div class="scene" id="scene8">
+        <div class="final-gift-card">
+            <div class="gift-card-ribbon"></div>
+            <div class="gift-card-balloons">🎈🎈🎈</div>
+            <h1 class="final-message">Happy BIRTHDAY To you MY EVERYTHING</h1>
+        </div>
+        <button class="pink-button" onclick="showScene(1)">Start Over</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
